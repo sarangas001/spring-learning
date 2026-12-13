@@ -1,8 +1,8 @@
 package com.telusko.controller;
 
 import com.telusko.dto.QuestionsWrapper;
+import com.telusko.dto.QuizDto;
 import com.telusko.dto.Response;
-import com.telusko.entity.Question;
 import com.telusko.service.IQuizService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -19,9 +19,9 @@ public class QuizController {
     private IQuizService service;
 
     @PostMapping("/create")
-    public ResponseEntity<String> createQuiz(@RequestParam("category") String category, @RequestParam("numQ") int numQ, @RequestParam("title") String title)
+    public ResponseEntity<String> createQuiz(@RequestBody QuizDto quizDto)
     {
-        return new ResponseEntity<>(service.createQuiz(category,numQ,title), HttpStatus.CREATED);
+        return new ResponseEntity<>(service.createQuiz(quizDto.getCategoryName(),quizDto.getNumQuestions(),quizDto.getTitle()), HttpStatus.CREATED);
     }
 
     @GetMapping("/get/{id}")
