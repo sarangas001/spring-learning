@@ -53,17 +53,6 @@ public class QuizService implements IQuizService {
                 "Quiz not found: " + id
         ));
 
-//        List<Question> questions = quiz.getQuztions();
-        int right = 0;
-//        int i = 0;
-//        for (Response response1 : response)
-//        {
-//            if (response1.getResponse().equals(questions.get(i).getRightAnswer()))
-//                right++;
-//
-//            i ++;
-//        }
-
-        return right;
+        return quizInterface.getScore(response).getBody();
     }
 }
