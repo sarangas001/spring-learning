@@ -34,7 +34,8 @@ public class AdvisorController
     public ResponseEntity<String> getAnswer(@PathVariable("message") String message,@RequestParam(defaultValue = "default") String conversationId)
     {
 
-        ChatResponse chatResponse = chatClient.prompt(message)
+        ChatResponse chatResponse = chatClient.prompt()
+                .user(message)
                 .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, conversationId))
                 .call()
                 .chatResponse();
