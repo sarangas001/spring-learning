@@ -1,0 +1,59 @@
+Title: Wireless Noise-Cancelling Headphones
+Description: Over-ear headphones with deep bass and soft cushioned ear pads, suited to work, travel and study.
+Price: $59.99
+Category: Electronics
+Features: Bluetooth 5.3, Active noise cancellation, 40-hour battery life, USB-C fast charging, Built-in microphone
+
+Title: Lightweight Running Shoes
+Description: Breathable running shoes with a cushioned sole for daily training.
+Price: $45.00
+Category: Footwear
+Features: Breathable mesh upper, Shock-absorbing sole, Non-slip grip, Sizes 6 to 11, Available in black/white/blue
+
+Title: Insulated Steel Water Bottle
+Description: Stainless steel bottle that keeps drinks hot or cold for hours.
+Price: $18.50
+Category: Home & Kitchen
+Features: 750 ml capacity, Double-wall vacuum insulation, Leak-proof lid, BPA-free, 24 hours cold and 12 hours hot
+
+Title: Small Business Website Package
+Description: Clean, mobile-friendly website design for small businesses.
+Price: $250.00
+Category: Web Services
+Features: Up to 5 pages, Responsive design, Contact form, Basic SEO setup, 1 month free support
+
+Title: Fitness Smart Watch
+Description: Smart watch that tracks daily activity, sleep and workouts.
+Price: $75.00
+Category: Wearables
+Features: Heart rate monitor, Sleep tracking, Step counter, Water resistant, 7-day battery life
+
+Title: Laptop Backpack
+Description: Roomy backpack with a padded laptop section for students and commuters.
+Price: $32.00
+Category: Bags & Accessories
+Features: Fits 15.6-inch laptops, Water-resistant fabric, USB charging port, Padded straps, Anti-theft pocket
+
+Title: LED Desk Lamp
+Description: Adjustable desk lamp that gives comfortable light for reading and working.
+Price: $24.99
+Category: Home & Office
+Features: 3 color modes, Adjustable brightness, Touch control, Foldable arm, USB powered
+
+Title: Wireless Ergonomic Mouse
+Description: Comfortable mouse designed to reduce wrist strain during long hours of use.
+Price: $21.00
+Category: Computer Accessories
+Features: 2.4 GHz wireless, Adjustable DPI, Silent clicks, Rechargeable battery, Ergonomic grip
+
+Title: Organic Green Tea Pack
+Description: Refreshing green tea made from selected Ceylon tea leaves.
+Price: $8.99
+Category: Food & Beverages
+Features: 50 tea bags, Organic leaves, No artificial flavors, Rich in antioxidants, Resealable pack
+
+Title: Non-Slip Yoga Mat
+Description: Soft, durable mat for yoga, stretching and home workouts.
+Price: $19.99
+Category: Sports & Fitness
+Features: 6 mm thickness, Non-slip surface, Lightweight, Easy to clean, Carrying strap
